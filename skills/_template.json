@@ -1,0 +1,19 @@
+{
+  "id": "example-skill",
+  "name": "示例扩展技能",
+  "version": "0.1.0",
+  "description": "复制此文件为 skills/<skill-id>.json 并修改字段即可提交新技能（下划线开头的文件会被构建脚本自动忽略）。",
+  "author": "lanx-x",
+  "icon": "🧩",
+  "homepage": "https://github.com/lanx-x/xa-buddy",
+  "keywords": ["示例", "演示"],
+  "min_server_version": "0.1.4",
+  "release": {
+    "repo": "lanx-x/xa-skill-example",
+    "tag": "v0.1.0",
+    "asset_map": {
+      "linux-x86_64-musl": "example-skill-linux-x86_64-musl.zip",
+      "linux-aarch64-musl": "example-skill-linux-aarch64-musl.zip"
+    }
+  }
+}
