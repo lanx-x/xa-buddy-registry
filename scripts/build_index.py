@@ -48,6 +48,15 @@ VALID_PLATFORMS = {
     "any",
 }
 
+RESERVED_BUILTIN_IDS = {
+    "echo",
+    "llm",
+    "music",
+    "radio",
+    "schedule",
+    "webhook",
+}
+
 SKILL_ID_RE = re.compile(r"^[a-z0-9][a-z0-9_-]{0,63}$")
 SHA256_RE = re.compile(r"^[0-9a-fA-F]{64}$")
 CHECKSUM_NAMES = {"checksums.txt", "sha256sums", "sha256sums.txt", "checksums.sha256"}
@@ -195,6 +204,8 @@ def validate_and_build_skill(
         raise ValueError(f"invalid skill id `{skill_id}` (must match {SKILL_ID_RE.pattern})")
     if path.stem != skill_id:
         raise ValueError(f"filename `{path.name}` must match skill id `{skill_id}.json`")
+    if skill_id in RESERVED_BUILTIN_IDS:
+        raise ValueError(f"skill id `{skill_id}` is reserved by a built-in xa-buddy skill")
 
     name = str(raw.get("name", "")).strip()
     if not name:
