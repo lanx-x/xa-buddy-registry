@@ -1,0 +1,19 @@
+{
+  "id": "gua-skill",
+  "name": "这瓜保熟吗",
+  "version": "0.1.0",
+  "description": "当被问到“这瓜保熟吗”时回复经典台词",
+  "author": "lanx-x",
+  "icon": "🍉",
+  "homepage": "https://github.com/lanx-x/xa-skill-gua",
+  "keywords": ["这瓜保熟吗"],
+  "min_server_version": "0.1.4",
+  "release": {
+    "repo": "lanx-x/xa-skill-gua",
+    "tag": "v0.1.0",
+    "asset_map": {
+      "linux-x86_64-musl": "gua-skill-linux-x86_64-musl.zip",
+      "linux-aarch64-musl": "gua-skill-linux-aarch64-musl.zip"
+    }
+  }
+}
