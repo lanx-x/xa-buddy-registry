@@ -17,3 +17,56 @@ jobs:
           python-version: "3.12"
       - name: Validate manifests (offline schema check)
         run: python3 scripts/build_index.py --check --out dist/index.json
+
+  auto-merge-xa-skills:
+    name: Auto-merge trusted xa-skills PR
+    needs: validate
+    if: >-
+      github.event.pull_request.head.repo.full_name == github.repository &&
+      startsWith(github.event.pull_request.head.ref, 'xa-skills/')
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      pull-requests: write
+      actions: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Verify PR only updates manifests from lanx-x/xa-skills
+        id: verify
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          PR_NUMBER: ${{ github.event.pull_request.number }}
+        run: |
+          python3 - <<'PY'
+          import json, os, subprocess, sys
+          from pathlib import Path
+
+          pr = os.environ["PR_NUMBER"]
+          out = subprocess.check_output(
+              ["gh", "pr", "view", pr, "--json", "files", "--jq", ".files[].path"],
+              text=True,
+          )
+          files = [line.strip() for line in out.splitlines() if line.strip()]
+          if not files:
+              sys.exit("PR has no changed files")
+          for f in files:
+              if not (f.startswith("skills/") and f.endswith(".json")):
+                  sys.exit(f"Refusing auto-merge: unexpected file changed: {f}")
+              data = json.loads(Path(f).read_text(encoding="utf-8"))
+              repo = (data.get("release") or {}).get("repo")
+              if repo != "lanx-x/xa-skills":
+                  sys.exit(f"Refusing auto-merge: {f} release.repo={repo!r} != 'lanx-x/xa-skills'")
+          print(f"Verified trusted xa-skills manifests: {files}")
+          PY
+
+      - name: Squash merge PR & trigger Pages publish
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          PR_NUMBER: ${{ github.event.pull_request.number }}
+        run: |
+          set -euo pipefail
+          gh pr merge "$PR_NUMBER" --squash --delete-branch
+          gh workflow run publish.yml --ref main

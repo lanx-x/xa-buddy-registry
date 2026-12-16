@@ -50,9 +50,6 @@ VALID_PLATFORMS = {
 
 RESERVED_BUILTIN_IDS = {
     "echo",
-    "llm",
-    "music",
-    "radio",
     "schedule",
     "webhook",
 }
