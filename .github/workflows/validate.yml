@@ -18,12 +18,12 @@ jobs:
       - name: Validate manifests (offline schema check)
         run: python3 scripts/build_index.py --check --out dist/index.json
 
-  auto-merge-xa-skills:
-    name: Auto-merge trusted xa-skills PR
+  auto-merge-xa-buddy-skills:
+    name: Auto-merge trusted xa-buddy-skills PR
     needs: validate
     if: >-
       github.event.pull_request.head.repo.full_name == github.repository &&
-      startsWith(github.event.pull_request.head.ref, 'xa-skills/')
+      startsWith(github.event.pull_request.head.ref, 'xa-buddy-skills/')
     runs-on: ubuntu-latest
     permissions:
       contents: write
@@ -34,7 +34,7 @@ jobs:
         with:
           fetch-depth: 0
 
-      - name: Verify PR only updates manifests from lanx-x/xa-skills
+      - name: Verify PR only updates manifests from lanx-x/xa-buddy-skills
         id: verify
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
@@ -57,9 +57,9 @@ jobs:
                   sys.exit(f"Refusing auto-merge: unexpected file changed: {f}")
               data = json.loads(Path(f).read_text(encoding="utf-8"))
               repo = (data.get("release") or {}).get("repo")
-              if repo != "lanx-x/xa-skills":
-                  sys.exit(f"Refusing auto-merge: {f} release.repo={repo!r} != 'lanx-x/xa-skills'")
-          print(f"Verified trusted xa-skills manifests: {files}")
+              if repo != "lanx-x/xa-buddy-skills":
+                  sys.exit(f"Refusing auto-merge: {f} release.repo={repo!r} != 'lanx-x/xa-buddy-skills'")
+          print(f"Verified trusted xa-buddy-skills manifests: {files}")
           PY
 
       - name: Squash merge PR & trigger Pages publish
