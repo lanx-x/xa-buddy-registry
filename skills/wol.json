@@ -1,7 +1,7 @@
 {
   "id": "wol",
   "name": "局域网唤醒 (WoL)",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "语音或接口触发 Wake-on-LAN 魔术包唤醒局域网主机，支持服务端直发与音箱代发",
   "author": "lanx-x",
   "icon": "⚡",
@@ -12,13 +12,15 @@
     "打开电脑",
     "打开台式机"
   ],
-  "min_server_version": "0.1.3",
+  "min_server_version": "0.1.7",
   "release": {
     "repo": "lanx-x/xa-buddy-skills",
-    "tag": "wol-v0.1.0",
+    "tag": "wol-v0.2.0",
     "asset_map": {
       "linux-x86_64-musl": "xa-skill-wol-linux-x86_64-musl.zip",
-      "linux-aarch64-musl": "xa-skill-wol-linux-aarch64-musl.zip"
+      "linux-aarch64-musl": "xa-skill-wol-linux-aarch64-musl.zip",
+      "darwin-aarch64": "xa-skill-wol-darwin-aarch64.zip",
+      "darwin-x86_64": "xa-skill-wol-darwin-x86_64.zip"
     }
   }
 }
