@@ -30,6 +30,10 @@
    ```
 4. 提交 PR 或合并到 `main` 后，GitHub Actions 会自动生成并发布最新的 `index.json`。
 
+## 运行环境
+
+原生技能省略顶层 `runtime`。Python 3 脚本声明 `"runtime": "python"`，还需 uv 时声明 `"runtime": "python-uv"`，与技能包中的 `skill.toml` 保持一致。索引保留该声明，技能中心据此提示用户选择 `XA_RT=py`。平台键 `any` 只代表不限制系统和架构。
+
 ## 标准平台键（Platform Keys）
 
 - `linux-x86_64-musl` / `linux-aarch64-musl`（推荐：静态链接，兼容 Alpine 与 Debian/Ubuntu）

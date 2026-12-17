@@ -50,7 +50,6 @@ VALID_PLATFORMS = {
 
 RESERVED_BUILTIN_IDS = {
     "echo",
-    "schedule",
     "webhook",
 }
 
@@ -274,6 +273,10 @@ def validate_and_build_skill(
         "keywords": keywords,
         "assets": dict(sorted(assets.items())),
     }
+    if "runtime" in raw:
+        if raw["runtime"] not in ("python", "python-uv"):
+            raise ValueError("runtime must be python or python-uv")
+        skill_obj["runtime"] = raw["runtime"]
     if author:
         skill_obj["author"] = str(author).strip()
     if icon:
