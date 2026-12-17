@@ -1,0 +1,21 @@
+{
+  "id": "rules",
+  "name": "语音规则",
+  "version": "0.2.0",
+  "description": "按关键词或正则匹配语音，执行本地动作或交给远端服务响应",
+  "author": "lanx-x",
+  "icon": "🔗",
+  "homepage": "https://github.com/lanx-x/xa-buddy-skills/tree/main/skills/rules",
+  "keywords": [],
+  "min_server_version": "0.1.7",
+  "release": {
+    "repo": "lanx-x/xa-buddy-skills",
+    "tag": "rules-v0.2.0",
+    "asset_map": {
+      "linux-x86_64-musl": "xa-skill-rules-linux-x86_64-musl.zip",
+      "linux-aarch64-musl": "xa-skill-rules-linux-aarch64-musl.zip",
+      "darwin-aarch64": "xa-skill-rules-darwin-aarch64.zip",
+      "darwin-x86_64": "xa-skill-rules-darwin-x86_64.zip"
+    }
+  }
+}
