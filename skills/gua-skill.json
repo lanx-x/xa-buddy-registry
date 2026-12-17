@@ -1,18 +1,16 @@
 {
   "id": "gua-skill",
-  "name": "这瓜保熟吗",
-  "version": "0.1.0",
-  "description": "当被问到“这瓜保熟吗”时回复经典台词（Python + uv 示例技能）",
+  "name": "华强买瓜",
+  "version": "0.1.1",
+  "description": "“这瓜保熟吗”开启华强视角，接一句“我问你这瓜保熟吗”推进情节",
   "author": "lanx-x",
   "icon": "🍉",
   "homepage": "https://github.com/lanx-x/xa-buddy-skills/tree/main/skills/gua",
-  "keywords": [
-    "这瓜保熟吗"
-  ],
+  "keywords": [],
   "min_server_version": "0.1.3",
   "release": {
     "repo": "lanx-x/xa-buddy-skills",
-    "tag": "gua-v0.1.0",
+    "tag": "gua-v0.1.1",
     "asset_map": {
       "any": "gua-skill-any.zip"
     }
