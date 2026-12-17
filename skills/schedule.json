@@ -1,0 +1,28 @@
+{
+  "id": "schedule",
+  "name": "日程管理",
+  "version": "0.2.0",
+  "description": "支持 .ics / Apple 家庭日历订阅、早间汇总播报、提前提醒及语音查询",
+  "author": "lanx-x",
+  "icon": "📅",
+  "homepage": "https://github.com/lanx-x/xa-buddy-skills/tree/main/skills/schedule",
+  "keywords": [
+    "今天有什么日程",
+    "今天有什么安排",
+    "明天有什么日程",
+    "明天有什么安排",
+    "今日日程",
+    "明日日程"
+  ],
+  "min_server_version": "0.1.7",
+  "release": {
+    "repo": "lanx-x/xa-buddy-skills",
+    "tag": "schedule-v0.2.0",
+    "asset_map": {
+      "linux-x86_64-musl": "xa-skill-schedule-linux-x86_64-musl.zip",
+      "linux-aarch64-musl": "xa-skill-schedule-linux-aarch64-musl.zip",
+      "darwin-aarch64": "xa-skill-schedule-darwin-aarch64.zip",
+      "darwin-x86_64": "xa-skill-schedule-darwin-x86_64.zip"
+    }
+  }
+}
