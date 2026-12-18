@@ -1,8 +1,8 @@
 {
   "id": "gua-skill",
   "name": "华强买瓜",
-  "version": "0.2.0",
-  "description": "说「这瓜保熟吗」播放第一段，播完后 10 秒内接「我问你这瓜保熟吗」播放第二段。小米云端模式需要再次唤醒音箱。",
+  "version": "0.2.3",
+  "description": "「这瓜保熟吗」开启华强视角，接着以「我问你这瓜保熟吗」推进剧情。小米云端模式需要再次唤醒音箱。",
   "author": "lanx-x",
   "icon": "🍉",
   "homepage": "https://github.com/lanx-x/xa-buddy-skills/tree/main/skills/gua",
@@ -10,7 +10,7 @@
   "min_server_version": "0.1.7",
   "release": {
     "repo": "lanx-x/xa-buddy-skills",
-    "tag": "gua-v0.2.0",
+    "tag": "gua-v0.2.3",
     "asset_map": {
       "any": "gua-skill-any.zip"
     }
