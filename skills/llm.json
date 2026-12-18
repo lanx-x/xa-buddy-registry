@@ -1,7 +1,7 @@
 {
   "id": "llm",
   "name": "大模型对话",
-  "version": "0.2.0",
+  "version": "0.2.2",
   "description": "接入任意 OpenAI 兼容 REST API（OpenAI / DeepSeek / 通义千问 / Ollama 等），支持多 Provider 语音指定与网页对话",
   "author": "lanx-x",
   "icon": "🤖",
@@ -22,7 +22,7 @@
   "min_server_version": "0.1.7",
   "release": {
     "repo": "lanx-x/xa-buddy-skills",
-    "tag": "llm-v0.2.0",
+    "tag": "llm-v0.2.2",
     "asset_map": {
       "linux-x86_64-musl": "xa-skill-llm-linux-x86_64-musl.zip",
       "linux-aarch64-musl": "xa-skill-llm-linux-aarch64-musl.zip",
