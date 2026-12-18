@@ -1,0 +1,21 @@
+{
+  "id": "gua-rust",
+  "name": "华强买瓜 - Rust版",
+  "version": "0.1.0",
+  "description": "「这瓜保熟吗」开启华强视角，接着以「我问你这瓜保熟吗」推进剧情。",
+  "author": "lanx-x",
+  "icon": "🍉",
+  "homepage": "https://github.com/lanx-x/xa-buddy-skills/tree/main/skills/gua-rust",
+  "keywords": [],
+  "min_server_version": "0.1.7",
+  "release": {
+    "repo": "lanx-x/xa-buddy-skills",
+    "tag": "gua-rust-v0.1.0",
+    "asset_map": {
+      "linux-x86_64-musl": "xa-skill-gua-rust-linux-x86_64-musl.zip",
+      "linux-aarch64-musl": "xa-skill-gua-rust-linux-aarch64-musl.zip",
+      "darwin-aarch64": "xa-skill-gua-rust-darwin-aarch64.zip",
+      "darwin-x86_64": "xa-skill-gua-rust-darwin-x86_64.zip"
+    }
+  }
+}
