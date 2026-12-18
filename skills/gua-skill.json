@@ -15,5 +15,5 @@
       "any": "gua-skill-any.zip"
     }
   },
-  "runtime": "python-uv"
+  "runtime": "python"
 }

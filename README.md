@@ -1,6 +1,6 @@
 # xa-buddy Skill Registry
 
-`xa-buddy` 官方扩展技能仓库，托管外部技能元数据与多架构发布索引。
+`xa-buddy` 技能集市，托管外部技能元数据与多架构发布索引。
 
 - **在线索引地址（GitHub Pages）**：`https://lanx-x.github.io/xa-buddy-registry/index.json`
 - **主项目仓库**：[lanx-x/xa-buddy](https://github.com/lanx-x/xa-buddy)
@@ -32,11 +32,11 @@
 
 ## 运行环境
 
-原生技能省略顶层 `runtime`。Python 3 脚本声明 `"runtime": "python"`，还需 uv 时声明 `"runtime": "python-uv"`，与技能包中的 `skill.toml` 保持一致。索引保留该声明，技能中心据此提示用户选择 `XA_RT=py`。平台键 `any` 只代表不限制系统和架构。
+原生技能省略顶层 `runtime`。Python 3 脚本声明 `"runtime": "python"`，与技能包中的 `skill.toml` 保持一致。索引保留该声明，技能中心据此提示用户选择 `XA_RUNTIME=python`。平台键 `any` 只代表不限制系统和架构。
 
 ## 标准平台键（Platform Keys）
 
-- `linux-x86_64-musl` / `linux-aarch64-musl`（推荐：静态链接，兼容 Alpine 与 Debian/Ubuntu）
+- `linux-x86_64-musl` / `linux-aarch64-musl`（推荐：静态链接，适用于 Alpine 与 Debian/Ubuntu）
 - `linux-x86_64-gnu` / `linux-aarch64-gnu`
 - `darwin-aarch64` / `darwin-x86_64`
 - `windows-x86_64`

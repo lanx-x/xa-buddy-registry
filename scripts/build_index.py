@@ -34,7 +34,7 @@ import urllib.request
 from pathlib import Path
 from typing import Any
 
-REGISTRY_NAME = "xa-buddy 官方技能仓库"
+REGISTRY_NAME = "xa-buddy 技能集市"
 REGISTRY_DESCRIPTION = "面向 xa-buddy 的扩展与社区技能集合"
 
 VALID_PLATFORMS = {
@@ -274,8 +274,8 @@ def validate_and_build_skill(
         "assets": dict(sorted(assets.items())),
     }
     if "runtime" in raw:
-        if raw["runtime"] not in ("python", "python-uv"):
-            raise ValueError("runtime must be python or python-uv")
+        if raw["runtime"] != "python":
+            raise ValueError("runtime must be python")
         skill_obj["runtime"] = raw["runtime"]
     if author:
         skill_obj["author"] = str(author).strip()
