@@ -1,10 +1,10 @@
 {
   "id": "llm",
   "name": "大模型对话",
-  "version": "0.2.2",
+  "version": "0.2.3",
   "description": "接入任意 OpenAI 兼容 REST API（OpenAI / DeepSeek / 通义千问 / Ollama 等），支持多 Provider 语音指定与网页对话",
   "author": "lanx-x",
-  "icon": "🤖",
+  "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0IiBmaWxsPSJ1cmwoI2cpIj4KICA8ZGVmcz4KICAgIDxsaW5lYXJHcmFkaWVudCBpZD0iZyIgeDE9IjAiIHkxPSIwIiB4Mj0iMCIgeTI9IjEiPgogICAgICA8c3RvcCBvZmZzZXQ9IjAiIHN0b3AtY29sb3I9IiM2MGM3ZmYiLz4KICAgICAgPHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjMTc2YmM5Ii8+CiAgICA8L2xpbmVhckdyYWRpZW50PgogIDwvZGVmcz4KICA8cGF0aCBkPSJNMTIgMnY1IiBzdHJva2U9IiM1NjY1ODAiIHN0cm9rZS13aWR0aD0iMiIvPgogIDxyZWN0IHg9IjEiIHk9IjUiIHdpZHRoPSIyMiIgaGVpZ2h0PSIxNiIgcng9IjYiLz4KICA8cmVjdCB4PSI0IiB5PSI4IiB3aWR0aD0iMTYiIGhlaWdodD0iOSIgcng9IjQiIGZpbGw9IiMxODNhNjQiLz4KICA8cGF0aCBkPSJNOSAxMXYzbTYtM3YzIiBzdHJva2U9IiM5ZmYiIHN0cm9rZS13aWR0aD0iMiIvPgo8L3N2Zz4K",
   "homepage": "https://github.com/lanx-x/xa-buddy-skills/tree/main/skills/llm",
   "keywords": [
     "问一下",
@@ -22,7 +22,7 @@
   "min_server_version": "0.1.7",
   "release": {
     "repo": "lanx-x/xa-buddy-skills",
-    "tag": "llm-v0.2.2",
+    "tag": "llm-v0.2.3",
     "asset_map": {
       "linux-x86_64-musl": "xa-skill-llm-linux-x86_64-musl.zip",
       "linux-aarch64-musl": "xa-skill-llm-linux-aarch64-musl.zip",
