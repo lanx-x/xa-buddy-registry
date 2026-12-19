@@ -1,10 +1,10 @@
 {
   "id": "schedule",
   "name": "日程管理",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "description": "支持 .ics / Apple 家庭日历订阅、早间汇总播报、提前提醒及语音查询",
   "author": "lanx-x",
-  "icon": "📅",
+  "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0IiBmaWxsPSJ1cmwoI2cpIj4KICA8ZGVmcz4KICAgIDxsaW5lYXJHcmFkaWVudCBpZD0iZyIgeDE9IjAiIHkxPSIwIiB4Mj0iMCIgeTI9IjEiPgogICAgICA8c3RvcCBvZmZzZXQ9IjAiIHN0b3AtY29sb3I9IiM2MGM3ZmYiLz4KICAgICAgPHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjMTc2YmM5Ii8+CiAgICA8L2xpbmVhckdyYWRpZW50PgogIDwvZGVmcz4KICA8cmVjdCB4PSIyIiB5PSIzIiB3aWR0aD0iMjAiIGhlaWdodD0iMTkiIHJ4PSIzIiBmaWxsPSIjZGFlNWVmIi8+CiAgPHBhdGggZD0iTTIgOVY1cTAtMiAyLTJoMTZxMiAwIDIgMnY0IiBmaWxsPSIjZWU1ZTUwIi8+CiAgPHBhdGggZD0iTTcgMXY1bTEwLTV2NU02IDEzaDEyTTYgMTdoOCIgc3Ryb2tlPSIjNTA2OTgyIiBzdHJva2Utd2lkdGg9IjIiLz4KPC9zdmc+Cg==",
   "homepage": "https://github.com/lanx-x/xa-buddy-skills/tree/main/skills/schedule",
   "keywords": [
     "今天有什么日程",
@@ -17,7 +17,7 @@
   "min_server_version": "0.1.7",
   "release": {
     "repo": "lanx-x/xa-buddy-skills",
-    "tag": "schedule-v0.2.0",
+    "tag": "schedule-v0.2.1",
     "asset_map": {
       "linux-x86_64-musl": "xa-skill-schedule-linux-x86_64-musl.zip",
       "linux-aarch64-musl": "xa-skill-schedule-linux-aarch64-musl.zip",
