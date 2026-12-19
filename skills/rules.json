@@ -1,16 +1,16 @@
 {
   "id": "rules",
   "name": "语音规则",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "description": "按关键词或正则匹配语音，执行本地动作或交给远端服务响应",
   "author": "lanx-x",
-  "icon": "🔗",
+  "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0IiBmaWxsPSJ1cmwoI2cpIj4KICA8ZGVmcz4KICAgIDxsaW5lYXJHcmFkaWVudCBpZD0iZyIgeDE9IjAiIHkxPSIwIiB4Mj0iMCIgeTI9IjEiPgogICAgICA8c3RvcCBvZmZzZXQ9IjAiIHN0b3AtY29sb3I9IiM2MGM3ZmYiLz4KICAgICAgPHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjMTc2YmM5Ii8+CiAgICA8L2xpbmVhckdyYWRpZW50PgogIDwvZGVmcz4KICA8cGF0aCBkPSJNNSAyaDE0YTQgNCAwIDAgMSA0IDR2OWE0IDQgMCAwIDEtNCA0aC04bC02IDR2LTRhNCA0IDAgMCAxLTQtNFY2YTQgNCAwIDAgMSA0LTRaIi8+CiAgPHBhdGggZmlsbD0iI2ZmZiIgZD0iTTYgN2g1djRjMCAyLTEuNSAzLjUtNC41IDQuNVYxNFE5IDEzIDkgMTEuNUg2Wm03IDBoNXY0YzAgMi0xLjUgMy41LTQuNSA0LjVWMTRxMi41LTEgMi41LTIuNWgtM1oiLz4KPC9zdmc+Cg==",
   "homepage": "https://github.com/lanx-x/xa-buddy-skills/tree/main/skills/rules",
   "keywords": [],
   "min_server_version": "0.1.7",
   "release": {
     "repo": "lanx-x/xa-buddy-skills",
-    "tag": "rules-v0.2.0",
+    "tag": "rules-v0.2.1",
     "asset_map": {
       "linux-x86_64-musl": "xa-skill-rules-linux-x86_64-musl.zip",
       "linux-aarch64-musl": "xa-skill-rules-linux-aarch64-musl.zip",
