@@ -1,10 +1,10 @@
 {
   "id": "radio",
   "name": "网络电台",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "description": "支持收听中国广播网（radio.cn / 云听）指定电台频道、语音点播、切台与实时直播节目展示",
   "author": "lanx-x",
-  "icon": "📻",
+  "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0IiBmaWxsPSJ1cmwoI2cpIj4KICA8ZGVmcz4KICAgIDxsaW5lYXJHcmFkaWVudCBpZD0iZyIgeDE9IjAiIHkxPSIwIiB4Mj0iMCIgeTI9IjEiPgogICAgICA8c3RvcCBvZmZzZXQ9IjAiIHN0b3AtY29sb3I9IiM2MGM3ZmYiLz4KICAgICAgPHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjMTc2YmM5Ii8+CiAgICA8L2xpbmVhckdyYWRpZW50PgogIDwvZGVmcz4KICA8cGF0aCBkPSJtNCA4IDE1LTciIHN0cm9rZT0iIzgyOTRhNSIgc3Ryb2tlLXdpZHRoPSIyIi8+CiAgPHJlY3QgeD0iMSIgeT0iNyIgd2lkdGg9IjIyIiBoZWlnaHQ9IjE1IiByeD0iMyIgZmlsbD0iI2VmOTk0MyIvPgogIDxjaXJjbGUgY3g9IjgiIGN5PSIxNC41IiByPSI1IiBmaWxsPSIjNDk1NTY5Ii8+CiAgPHBhdGggZD0iTTE1IDEyaDZtLTYgNGg0IiBzdHJva2U9IiNmZmYiIHN0cm9rZS13aWR0aD0iMiIvPgo8L3N2Zz4K",
   "homepage": "https://github.com/lanx-x/xa-buddy-skills/tree/main/skills/radio",
   "keywords": [
     "打开电台",
@@ -24,7 +24,7 @@
   "min_server_version": "0.1.7",
   "release": {
     "repo": "lanx-x/xa-buddy-skills",
-    "tag": "radio-v0.2.0",
+    "tag": "radio-v0.2.1",
     "asset_map": {
       "linux-x86_64-musl": "xa-skill-radio-linux-x86_64-musl.zip",
       "linux-aarch64-musl": "xa-skill-radio-linux-aarch64-musl.zip",
