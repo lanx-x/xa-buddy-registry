@@ -1,18 +1,18 @@
 {
   "id": "xiaozhi",
   "name": "小智语音",
-  "version": "0.1.1",
-  "description": "说「你好小智」连接小智服务端，使用服务端配置的模型/音色进行语音聊天. 使用「退出对话」手动退出, 或者超时退出. 使用音箱助手可以连续对话, 使用云端接入每轮对话都要手动唤醒开麦",
+  "version": "0.1.2",
+  "description": "以「我找小智」开始，使用服务端配置的模型/音色进行语音聊天. 使用音箱助手可以连续对话, 使用云端接入每轮对话都要手动唤醒开麦",
   "author": "lanx-x",
   "icon": "data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iNjQiIGhlaWdodD0iNjQiIHZpZXdCb3g9IjAgMCA1MTIgNTEyIiBmaWxsPSJub25lIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPgogIDxyZWN0IHdpZHRoPSI1MTIiIGhlaWdodD0iNTEyIiByeD0iMTEyIiBmaWxsPSIjRjVGQkZGIi8+CiAgPHBhdGggZD0iTTI1NiAxNjB2LTQyIiBzdHJva2U9InVybCgjbWFyaykiIHN0cm9rZS13aWR0aD0iMzAiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgLz4KICA8Y2lyY2xlIGN4PSIyNTYiIGN5PSIxMDAiIHI9IjM3IiBmaWxsPSJ1cmwoI21hcmspIiAvPgogIDxwYXRoIGQ9Ik0xNjggMTYwaDE3NmM1OCAwIDEwNSA0NyAxMDUgMTA1cy00NyAxMDUtMTA1IDEwNWgtMzlsLTU1IDUwLTctNTBoLTc1Yy01OCAwLTEwNS00Ny0xMDUtMTA1czQ3LTEwNSAxMDUtMTA1WiIgZmlsbD0id2hpdGUiIHN0cm9rZT0idXJsKCNtYXJrKSIgc3Ryb2tlLXdpZHRoPSIzNCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgLz4KICA8cmVjdCB4PSIxODEiIHk9IjIyOSIgd2lkdGg9IjM2IiBoZWlnaHQ9IjY3IiByeD0iMTgiIGZpbGw9InVybCgjbWFyaykiIC8+CiAgPHJlY3QgeD0iMjk1IiB5PSIyMjkiIHdpZHRoPSIzNiIgaGVpZ2h0PSI2NyIgcng9IjE4IiBmaWxsPSJ1cmwoI21hcmspIiAvPgogIDxkZWZzPgogICAgPGxpbmVhckdyYWRpZW50IGlkPSJtYXJrIiB4MT0iOTEiIHkxPSIzNjEiIHgyPSI0MDciIHkyPSIxMzUiIGdyYWRpZW50VW5pdHM9InVzZXJTcGFjZU9uVXNlIj4KICAgICAgPHN0b3Agc3RvcC1jb2xvcj0iIzE5QzZFOCIgLz4KICAgICAgPHN0b3Agb2Zmc2V0PSIwLjQ4IiBzdG9wLWNvbG9yPSIjMTQ5OEZGIiAvPgogICAgICA8c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiMxNzYwRkYiIC8+CiAgICA8L2xpbmVhckdyYWRpZW50PgogIDwvZGVmcz4KPC9zdmc+Cg==",
   "homepage": "https://github.com/lanx-x/xa-buddy-skills/tree/main/skills/xiaozhi",
   "keywords": [
-    "你好小智"
+    "我找小智"
   ],
   "min_server_version": "0.1.15",
   "release": {
     "repo": "lanx-x/xa-buddy-skills",
-    "tag": "xiaozhi-v0.1.1",
+    "tag": "xiaozhi-v0.1.2",
     "asset_map": {
       "linux-x86_64-musl": "xa-skill-xiaozhi-linux-x86_64-musl.zip",
       "linux-aarch64-musl": "xa-skill-xiaozhi-linux-aarch64-musl.zip",
