@@ -1,0 +1,23 @@
+{
+  "id": "xiaozhi",
+  "name": "小智语音",
+  "version": "0.1.0",
+  "description": "说「你好小智」连接小智服务端，使用服务端配置的模型/音色进行语音聊天. 使用「退出对话」手动退出, 或者超时退出. 使用音箱助手可以连续对话, 使用云端接入每轮对话都要手动唤醒开麦",
+  "author": "lanx-x",
+  "icon": "🤖",
+  "homepage": "https://github.com/lanx-x/xa-buddy-skills/tree/main/skills/xiaozhi",
+  "keywords": [
+    "你好小智"
+  ],
+  "min_server_version": "0.1.15",
+  "release": {
+    "repo": "lanx-x/xa-buddy-skills",
+    "tag": "xiaozhi-v0.1.0",
+    "asset_map": {
+      "linux-x86_64-musl": "xa-skill-xiaozhi-linux-x86_64-musl.zip",
+      "linux-aarch64-musl": "xa-skill-xiaozhi-linux-aarch64-musl.zip",
+      "darwin-aarch64": "xa-skill-xiaozhi-darwin-aarch64.zip",
+      "darwin-x86_64": "xa-skill-xiaozhi-darwin-x86_64.zip"
+    }
+  }
+}
