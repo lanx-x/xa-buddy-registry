@@ -1,16 +1,16 @@
 {
   "id": "gua-python",
   "name": "华强买瓜 - Python版",
-  "version": "0.2.4",
+  "version": "0.2.5",
   "description": "「这瓜保熟吗」开启华强视角，接着以「我问你这瓜保熟吗」推进剧情。小米云端模式需要再次唤醒音箱。",
   "author": "lanx-x",
-  "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0Ij4KICA8cGF0aCBkPSJNMiA1aDIwYTEgMSAwIDAgMSAxIDFjMCA4LjYtNC44IDE0LTExIDE0UzEgMTQuNiAxIDZhMSAxIDAgMCAxIDEtMVoiIGZpbGw9IiMyZjllNTgiLz4KICA8cGF0aCBkPSJNMy4yIDdoMTcuNmMwIDcuMi00IDExLjgtOC44IDExLjhTMy4yIDE0LjIgMy4yIDdaIiBmaWxsPSIjYjhlZjhhIi8+CiAgPHBhdGggZD0iTTUgN2gxNGMwIDYtMy4xIDEwLjItNyAxMC4yUzUgMTMgNSA3WiIgZmlsbD0iI2ZmNWE2ZSIvPgogIDxwYXRoIGQ9Ik04LjMgMTAuMWMuNi0uNiAxLjQtLjIgMS4xLjYtLjIuNy0uOCAxLjItMS4zIDEuMS0uNS0uMS0uNC0uOS4yLTEuN1ptNi4zLTEuNGMuOCAwIDEuMi41LjkgMS0uMy41LTEgLjgtMS41LjYtLjUtLjItLjItLjkuNi0xLjZabS0yLjcgMy41Yy41LS40IDEuMSAwIC45LjUtLjIuNi0uNiAxLTEgLjktLjQtLjEtLjQtLjguMS0xLjRaIiBmaWxsPSIjNTQyNDFmIi8+CiAgPHBhdGggZD0iTTguNCA2LjJjMS4xLS44IDIuNC0xLjEgMy42LTEuMXMyLjUuMyAzLjYgMS4xIiBmaWxsPSJub25lIiBzdHJva2U9IiNmZmY0ZjUiIHN0cm9rZS13aWR0aD0iMS4yIiBzdHJva2UtbGluZWNhcD0icm91bmQiIG9wYWNpdHk9Ii43Ii8+Cjwvc3ZnPgo=",
+  "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0Ij4KICA8ZyB0cmFuc2Zvcm09InJvdGF0ZSgxMiAxMiAxMykiPgogICAgPHBhdGggZD0iTTEgMTZRMTIgMjMgMjMgMTZRMjMuNiAxNi44IDIyLjggMTcuOEExNC41IDE0LjUgMCAwIDEgMS4yIDE3LjhRLjQgMTYuOCAxIDE2WiIgZmlsbD0iIzIzODc1YiIvPgogICAgPHBhdGggZD0iTTEgMTYgMy4zIDEyLjhIMjAuN0wyMyAxNlExMiAyNiAxIDE2WiIgZmlsbD0iI2I5ZWQ5MSIvPgogICAgPHBhdGggZD0iTTIuMiAxNC4zIDEwLjggMi40UTEyIC44IDEzLjIgMi40TDIxLjggMTQuM1ExMiAyMyAyLjIgMTQuM1oiIGZpbGw9IiNmMzViNTIiLz4KICAgIDxwYXRoIGQ9Ik0xMiA3LjV2MS40TTguNSAxMmwtLjYgMS4zbTguMiAwLS42LTEuMyIgc3Ryb2tlPSIjNDk1NTY5IiBzdHJva2Utd2lkdGg9IjEuOSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+CiAgPC9nPgogIDxwYXRoIGQ9Ik0yMSA0LjUgMTkuNCA2TTIyLjQgOWgtMiIgc3Ryb2tlPSIjMzk4ZWUxIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPgo8L3N2Zz4K",
   "homepage": "https://github.com/lanx-x/xa-buddy-skills/tree/main/skills/gua-python",
   "keywords": [],
   "min_server_version": "0.1.7",
   "release": {
     "repo": "lanx-x/xa-buddy-skills",
-    "tag": "gua-python-v0.2.4",
+    "tag": "gua-python-v0.2.5",
     "asset_map": {
       "any": "gua-python-any.zip"
     }
