@@ -1,0 +1,23 @@
+{
+  "id": "realtime-demo",
+  "name": "全双工演示",
+  "version": "0.1.0",
+  "description": "本地回环演示全双工实时音频：边播放边采集，说话即可打断当前回放. 需要退出请点击面板按钮",
+  "author": "lanx-x",
+  "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCIgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0Ij4KICA8ZGVmcz4KICAgIDxsaW5lYXJHcmFkaWVudCBpZD0iYmciIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj4KICAgICAgPHN0b3Agb2Zmc2V0PSIwIiBzdG9wLWNvbG9yPSIjNjM2NmYxIi8+CiAgICAgIDxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iIzBlYTVlOSIvPgogICAgPC9saW5lYXJHcmFkaWVudD4KICA8L2RlZnM+CiAgPHJlY3Qgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0IiByeD0iMTQiIGZpbGw9InVybCgjYmcpIi8+CiAgPHBhdGggZD0iTTE0IDMyYzQtMTIgOC0xMiAxMiAwczggMTIgMTIgMCA4LTEyIDEyIDAiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2ZmZiIgc3Ryb2tlLXdpZHRoPSI0IiBzdHJva2UtbGluZWNhcD0icm91bmQiIG9wYWNpdHk9IjAuOTUiLz4KICA8Y2lyY2xlIGN4PSIxNCIgY3k9IjMyIiByPSIzIiBmaWxsPSIjZmZmIi8+CiAgPGNpcmNsZSBjeD0iNTAiIGN5PSIzMiIgcj0iMyIgZmlsbD0iI2ZmZiIvPgo8L3N2Zz4K",
+  "homepage": "https://github.com/lanx-x/xa-buddy-skills/tree/main/skills/realtime-demo",
+  "keywords": [
+    "开始实时对话"
+  ],
+  "min_server_version": "0.2.0",
+  "release": {
+    "repo": "lanx-x/xa-buddy-skills",
+    "tag": "realtime-demo-v0.1.0",
+    "asset_map": {
+      "linux-x86_64-musl": "xa-skill-realtime-demo-linux-x86_64-musl.zip",
+      "linux-aarch64-musl": "xa-skill-realtime-demo-linux-aarch64-musl.zip",
+      "darwin-aarch64": "xa-skill-realtime-demo-darwin-aarch64.zip",
+      "darwin-x86_64": "xa-skill-realtime-demo-darwin-x86_64.zip"
+    }
+  }
+}
